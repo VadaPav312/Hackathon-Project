@@ -1,0 +1,38 @@
+# Secrets — the real .env never gets committed. .env.example does.
+.env
+.env.local
+*.pem
+*.p8
+*.p12
+*.mobileprovision
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+# …except the app's, so every build resolves the same Firebase SDK version.
+!Seismic.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+
+# macOS
+.DS_Store
+
+# Capacitor
+app/node_modules/
+app/ios/App/Pods/
+app/ios/App/App/public/
+app/ios/DerivedData/
+app/ios/App/build/

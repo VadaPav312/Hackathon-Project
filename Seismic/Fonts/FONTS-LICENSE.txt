@@ -1,0 +1,9 @@
+Fonts bundled with SEISMIC, all licensed under the SIL Open Font License 1.1
+(https://openfontlicense.org):
+
+- Instrument Serif  — The Instrument Serif Project Authors (github.com/Instrument/instrument-serif)
+- Schibsted Grotesk — The Schibsted Grotesk Project Authors (github.com/schibsted/schibsted-grotesk)
+- DM Mono           — The DM Mono Project Authors (github.com/googlefonts/dm-mono)
+
+Latin subsets as distributed by Fontsource. The same files ship in the iOS
+app under Seismic/Fonts.

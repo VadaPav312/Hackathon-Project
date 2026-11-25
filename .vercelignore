@@ -1,0 +1,12 @@
+# Only the static web build is deployed. The Swift app, firmware and secrets stay out.
+Seismic/
+Seismic.xcodeproj/
+SeismicKit/
+SeismicWidgets/
+supabase/
+arduino.*
+.env
+.env.*
+*.md
+presentation.txt
+web/test/

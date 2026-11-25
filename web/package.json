@@ -1,0 +1,11 @@
+{
+  "name": "seismic-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SEISMIC in the browser — a static build deployed to Vercel",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 5173 --directory www",
+    "test": "node --test 'test/**/*.test.js'"
+  }
+}
